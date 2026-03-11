@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Toss Game</title>
+    <style>
+        body{
+            background: linear-gradient(45deg,rgb(149, 243, 238), rgb(144, 204, 239), rgb(232, 204, 253), rgb(231, 153, 199));
+            height: 100vh;
+            text-align: center;
+            color: white;
+        }
+        img{
+            background: transparent;
+            overflow: hidden;
+            height: 100px;
+            width: 100px;
+            border-radius: 50%;
+        }
+        button{
+            height: 35px;
+            width: 70px;
+            border-radius: 10px;
+            background-color: antiquewhite;
+            font-weight: bold;
+
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+    <h2>Simple Toss Game</h2>
+    <img src="rupee.jpg" height="100px" width="100px">
+    <br>
+    <br>
+
+    <button id="headsBtn">Heads</button>
+    <button id="tailsBtn">Tails</button>
+    </body>
+    <h3 id="result"></h3>
+
+ <script>
+        // Get the buttons and result text
+        const headsBtn = document.getElementById("headsBtn");
+        const tailsBtn = document.getElementById("tailsBtn");
+        const resultText = document.getElementById("result");
+
+        // Function to simulate the toss
+        function toss(guess) {
+            // Randomly choose Heads or Tails
+            const randomNumber = Math.random(); // gives number between 0 and 1
+            let tossResult;
+
+            if (randomNumber < 0.5) {
+                tossResult = "Heads";
+            } else {
+                tossResult = "Tails";
+            }
+
+            // Compare user's guess with result
+            if (guess === tossResult) {
+                resultText.textContent = "You chose " + guess + ". It's " + tossResult + "! 🎉 You win!";
+            } else {
+                resultText.textContent = "You chose " + guess + ". It's " + tossResult + "! 😢 You lose.";
+            }
+        }
+
+        // Add click events to buttons
+        headsBtn.addEventListener("click", function() {
+            toss("Heads");
+        });
+
+        tailsBtn.addEventListener("click", function() {
+            toss("Tails");
+        });
+    </script>
+</body>
+</html>

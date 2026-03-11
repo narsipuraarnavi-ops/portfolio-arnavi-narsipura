@@ -1,0 +1,48 @@
+body {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  font-family: sans-serif;
+  color: white;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  text-align: center;
+  margin-top: 30px;
+}
+
+/* Main box that holds all cards */
+.main-container {
+  display: grid;
+  grid-template-columns: 50% 50%; /* Two equal columns */
+  gap: 20px; /* Space between boxes */
+  padding: 40px 100px;
+}
+
+/* Individual cards */
+.card {
+  background: rgba(255, 255, 255, 0.15);
+  text-align: center;
+  border-radius: 15px;
+  padding: 20px;
+}
+
+/* Headings inside cards */
+.card h3 {
+  color: #fff;
+}
+
+/* Paragraph text inside cards */
+.card p {
+  color: #ddd;
+}
+
+/* Button design */
+.card-button {
+  background-color: #ff6b81;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+}

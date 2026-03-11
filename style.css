@@ -1,0 +1,398 @@
+/* "*" applies for everything in the css fil */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Georgia, serif;
+}
+
+body {
+  background: #f5ede3;
+  color: #5a1e1e;
+  align-content: center;
+}
+/*
+.card-container {
+  display: flex;
+  flex-direction: column;   /* Stack cards vertically */
+  /*align-items: center;      /* Center them horizontally */
+ /* justify-content: center;  /* Center vertically if container has height */
+  /*gap: 30px;
+  width: 500px;   
+}*/
+
+/* Container for all home cards */
+.home-container {
+  display: flex;
+  justify-content: space-evenly; /* spreads cards evenly across the page */
+  align-items: flex-start;       /* aligns them from the top */
+  flex-wrap: nowrap;             /* keeps them in one row */
+  width: 100%;                   /* full horizontal width */
+  margin: 40px auto;
+  padding: 20px 40px;
+  box-sizing: border-box;
+}
+
+/* Common style for all cards */
+.home-card .home-card2  .home-card3 {
+  flex: 1;                       /* makes each card expand equally */
+  max-width:max-content;              /* keeps cards from getting too big */
+  min-height: 500px;             /* equal height */
+  margin: 30px 15px;                /* spacing between cards */
+  background-color: white;
+  border-radius: 12px;
+  padding: 25px;
+  text-align: center;
+  justify-content: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: 0.3s ease;
+}
+
+.home-card:hover, .home-card2:hover, .home-card3:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(139,46,46,0.2);
+}
+
+/* NAVIGATION */
+
+.nav-dark {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  padding: 25px;
+}
+
+.nav-dark a {
+  text-decoration: none;
+  color: #5a1e1e;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.nav-dark a:hover {
+  color: #8b2e2e;
+}
+
+/* HERO SECTION */
+
+.home-hero {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 80px 40px;
+  position: relative;
+}
+
+.hero-left h1 {
+  font-size: 55px;
+}
+
+.hero-left span {
+  color: #8b2e2e;
+}
+
+.hero-sub {
+  margin-top: 20px;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.hero-right img {
+  width: 450px;
+  border-radius: 50%;
+  border: 5px solid #8b2e2e;
+}
+
+/* ABOUT PREVIEW */
+
+.home-about {
+  text-align: center;
+  margin:0% ;
+}
+
+.home-about h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.home-about p {
+  width: 60%;
+  margin: auto;
+  line-height: 1.6;
+}
+
+/* CONTACT */
+
+.home-contact {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+/* SOCIAL */
+
+.home-social {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.social-buttons a {
+  display: inline-block;
+  margin: 10px;
+  padding: 10px 20px;
+  border: 2px solid #8b2e2e;
+  border-radius: 25px;
+  text-decoration: none;
+  color: #5a1e1e;
+}
+
+.social-buttons a:hover {
+  background: #8b2e2e;
+  color: white;
+}
+
+/* SHAPES */
+
+.circle {
+  position: absolute;
+  border-radius: 50%;
+  animation: float1 3s infinite;
+}
+
+.circle1 {
+  width: 270px;
+  height: 270px;
+  background: #8b2e2e20;
+  top: -100px;
+  right: -80px;
+  animation: float1 3s infinite;
+}
+
+.circle2 {
+  width: 200px;
+  height: 200px;
+  background: #5a1e1e15;
+  bottom: -80px;
+  left: -60px;
+  animation: float2 4s infinite;
+}
+
+.circle3 {
+  width: 150px;
+  height: 150px;
+  background: #8b2e2e15;
+  top: 50%;
+  left: 10%;
+  animation: float1 5s infinite;
+}
+.circle4 {
+  width: 150px;
+  height: 150px;
+  background: #8b2e2e15;
+  top: 50%;
+  left: 10%;
+  animation: float1 5s infinite;
+}
+
+/* ANIMATIONS */
+
+@keyframes float1 {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(20px); }
+  100% { transform: translateY(0); }
+}
+
+@keyframes float2 {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+  100% { transform: translateY(0); }
+}
+
+
+/* ABOUT PAGE */
+
+
+.about-section {
+  text-align: center;
+  padding: 100px 20px;
+  position: relative;
+}
+
+.about-section h1 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.about-section p {
+  width: 60%;
+  margin: auto;
+  line-height: 1.8;
+}
+/* ABOUT INTRO */
+.about-intro {
+  width: 60%;
+  margin: 20px auto 50px auto;
+  line-height: 1.8;
+}
+
+/* GRID */
+
+.about-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+/* CARDS */
+
+.about-card {
+  width: 250px;
+  padding: 25px;
+  background: #ffffffaa;
+  border-radius: 20px;
+  border: 2px solid #8b2e2e30;
+  transition: 0.4s;
+  text-align: center;
+}
+
+.about-card h3 {
+  margin-bottom: 15px;
+  color: #8b2e2e;
+}
+
+/* HOVER EFFECT */
+
+.about-card:hover {
+  transform: translateY(-10px);
+  background: #8b2e2e;
+  color: white;
+}
+
+.about-card:hover h3 {
+  color: white;
+}
+
+
+/* SKILLS PAGE */
+/* --- PROJECTS SECTION --- */
+.skills-section {
+  max-width: 900px;          /* keeps the content from stretching */
+  margin: 0 auto;            /* centers the section */
+  padding: 60px 20px;
+  text-align: center;        /* centers text + heading */
+  position: relative;
+}
+
+/* --- HEADING --- */
+.skills-section h1 {
+  color: #5c2018;
+  font-size: 2.4rem;
+  font-weight: 800;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+/* --- PROJECT CARDS --- */
+.project-card {
+  background: #fdf6ef;
+  border: 1px solid #e2cdbf;
+  border-radius: 16px;
+  padding: 28px;
+  text-align: center;
+  width: 100%;
+  max-width: 700px;          /* keeps cards from being too wide */
+  margin: 0 auto 40px;       /* centers each card + adds spacing */
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.project-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #f4c430, transparent);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  border-color: #d8b68a;
+  box-shadow: 0 8px 20px rgba(92, 32, 24, 0.15);
+}
+
+.project-card:hover::before {
+  opacity: 1;
+}
+
+/* --- TEXT STYLING --- */
+.project-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #5c2018;
+  margin-bottom: 10px;
+}
+
+.project-desc {
+  font-size: 0.9rem;
+  color: #7a4a3b;
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
+/* --- LINK STYLING --- */
+.project-card a {
+  color: #b26e27;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.project-card a:hover {
+  color: #f4c430;
+}
+
+/* --- OPTIONAL: REMOVE <br><br> GAP --- */
+.project-card + br {
+  display: none;
+}
+
+.skills-section {
+  background: #fdf6ef;
+  border: 1px solid #e2cdbf;
+  border-radius: 16px;
+  padding: 28px;
+  text-align: center;
+  width: 100%;
+  max-width: 700px;          /* keeps cards from being too wide */
+  margin: 0 auto 40px;       /* centers each card + adds spacing */
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.skills-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #f4c430, transparent);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.skills-section:hover {
+  transform: translateY(-6px);
+  border-color: #d8b68a;
+  box-shadow: 0 8px 20px rgba(92, 32, 24, 0.15);
+}
+
+.skills-section:hover::before {
+  opacity: 1;
+}

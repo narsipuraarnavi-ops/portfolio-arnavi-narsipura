@@ -1,0 +1,42 @@
+body
+{
+    background-image: url(galaxy.jpg);
+    background-size: cover;
+    background-position: center;
+    margin: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: white;
+}
+h1
+{
+   font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+   font-size: 40px;
+}
+h2
+{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 30px;
+}
+p
+{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 18px;
+}
+ul
+{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 18px;
+}
+.navbar
+{
+   background-color: aliceblue;
+   width: fit-content;
+   padding: 25px;
+   border-radius: 40px;
+   margin: 20px;
+   color: black;
+   font-weight:500;
+}
+a{
+    color: black;
+}

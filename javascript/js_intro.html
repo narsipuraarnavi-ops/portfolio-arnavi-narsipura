@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+    </style>
+</head>
+<body>
+
+     <!--Basic operations using javascript
+     console.log("Hello World");
+        let name="Riddhi";
+        let roll=2510040078;
+        let present=true;
+        let pi=3.1417;
+        console.log(name);
+         console.log(roll);
+          console.log(present);
+           console.log(pi);
+           console.log(typeof(pi));
+           console.log(typeof(name));
+           console.log(10+20);
+           console.log(10*20);
+           console.log(10%5);
+           let a=20,b=50;
+           if(a>b)
+           console.log("a is big");
+           else
+           console.log("b is big");
+        let i;
+          for( i=1;i<=10;i++)
+          {
+            console.log(5*i);
+          }-->
+
+          <h1 id="main-heading">Welcome</h1>
+          <button onclick="changetext()">Change</button><br><br>
+          <img src="dom_tree.png" height="200">
+          <p>DOM-Document Object Module.Tree structure representation of html document.When code is given to browser for rendering ,browser takes code and translate it into dom tree.The root element is document.
+            It represents as an entry point to your doc.
+            Js uses dom tree to target particular html elements to modify/edit the content.
+              To understand and locate the elements to whom js should be applied. </p>
+    
+    <script>
+        function changetext()
+        {
+            document.getElementById("main-heading").textContent="Welcome to Java Script";
+            document.getElementById("main-heading").style.color="plum";
+            document.getElementById("main-heading").style.fontFamily="cursive";
+            document.getElementById("main-heading").style.fontSize="30lpx";
+        }
+
+    </script>
+</body>
+</html>

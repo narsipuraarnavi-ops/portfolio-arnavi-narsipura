@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="forms.css">
+    <title>Application Form</title>
+</head>
+<body>
+    <form>
+    <h2>Student Admission Form</h2>
+
+    <fieldset>
+        <legend>Personal Details</legend>
+        <br>
+        <label>Full Name:</label><br>
+        <input type="text" placeholder="Enter full name" required autofocus>
+        <br><br>
+        <label>Email:</label><br>
+        <input type="text" placeholder="abc12@gmail.com" required>
+        <br><br>
+        <label>Password:</label><br>
+        <input type="password" placeholder="Enter password" required>
+        <br><br>
+        <label>Mobile Number:</label><br>
+        <input type="tel" placeholder="0000000000" pattern="[0-9](10)" maxlength="10" required>
+        <br><br>
+        <label>Date of Birth:</label><br>
+        <input type="date" required autofocus>
+        <br><br>
+        <label>Age:</label><br>
+        <input type="num" min="17" max="60" placeholder="Enter age"required autofocus>
+    </fieldset>
+        <br>
+    <fieldset>
+        <legend>Academic Details</legend><br>
+        <fieldset>
+            <legend>Education Details</legend>
+            <label>High-level Education</label>
+            <select required>
+                <option>select</option>
+                <option>B.Tech</option>
+                <option>M.Tech</option>
+            </select>
+            <br><br>
+            <label>Course</label>
+            <input type="text" list="branches" placeholder="select a course">
+                <datalist id="branches">
+                <option>CSE</option>
+                <option>ECE</option>
+                <option>AI&DS</option>
+                <option>Astronomy</option>
+                <option>Cosmology</option>
+                <option>Aerospace Engineering</option>
+                <option>Aeronautical Engineering</option>
+                </datalist>
+            <br><br>
+            <label>Percentage</label>
+            <input type="range" required>
+        </fieldset>
+        <br><br>
+        <label>Percentage</label>
+        <input type="range" min="40" max="100">
+    </fieldset>
+    <br>
+    <fieldset>
+        <legend>Preferences</legend>
+        <br>
+        <label>Gender:</label><br><br>
+        <label>Male
+        <input type="radio" name="Gender" id="Men"></label>
+         <label>Female
+        <input type="radio" name="Gender" id="Female"></label>
+         <label>Other
+        <input type="radio" name="Gender" id="Other"></label>
+        <br><br>
+        <label>Languages known:</label><br><br>
+        <label>English
+        <input type="checkbox" name="lang" id="English">
+        </label>
+        <label>Hindi
+            <input type="checkbox" name="lang" id="Hindi">
+        </label>
+        <label>Korean
+            <input type="checkbox" name="lang" id="korean">
+        </label>
+        <label>Japanese
+            <input type="checkbox" name="lang" id="japanese">
+        </label>
+        <label>Chinese
+            <input type="checkbox" name="lang" id="chinese">
+        </label>
+        <br><br>
+        <label>Upload Photo:</label>
+        <input type="file">
+        <br><br>
+        <label>Favourite Color:</label>
+        <input type="color">
+        <br><br>
+        <label>Comments:</label>
+        <textarea rows:5></textarea>
+         </fieldset>
+        <button>Reset</button>
+         <button>Submit</button>
+              
+        
+
+    </form>
+ 
+    
+</body>
+</html>

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+         <!--Gives the name of your website-->
+        <title>
+            Krishna Website
+        </title>
+        <!--This makes sure that your webpage adjusts to the screen of your device(incase you use a mobile instead of laptop)-->
+        <meta name="viewport" content="width=device-width , intial-scale=1.0">
+    </head>
+
+    <body style="background-color: rgb(228, 209, 225);">
+
+        <h1 align="center"><i><span style="color: rgb(143, 18, 88);">🪷Radhe Radhe🪷</span></i></h1>
+
+        <h2 align="center"><i><span style="color: rgb(149, 27, 96);">🌷Jai shree krishna🌷</span></h2>
+
+        <!--Inserting an image-->
+        <center><img src="13_.jpg" height="300" title="This is jimin!"></center> 
+
+        <p align="center">Want to know more about him?</p>
+        <p align="center">Click on this link!</p>
+        
+         <!--Inserting a hyperlink-->
+        <a href="https://en.wikipedia.org/wiki/Jimin"target=_blank title="This takes you to Jimin's wikipedia!">
+            
+            <center>JIMIN!</center>
+        </a>
+
+         <!--br is used to give an extra blank line-->
+        <br>
+
+         <!--Inserting an audio-->
+       <center><audio controls src="butter.mp3" title="This a song by BTS!" ></audio></center>
+       <p align="center"><b>Song:</b> <i><span style="color:rgb(232, 11, 147);">Butter</span></i> by<b> BTS</b></p>
+
+        <!--Inserting a video-->
+       <center><video controls src="The marias - Heavy(MV).mp4" title="This is a song by The Marias!"></video></center>
+       <p align="center"><b>Song:</b> <i><span  style="color: rgb(232, 11, 147);">Heavy</span></i> by<b> The Marias</b></p>
+
+        <!--Lists(unodered,odered,description lists)-->
+        <p><b>The Memeber's of BTS!</b>
+       <ul>
+        <li>
+            BTS
+            <ul>
+                <li>NAMJOON</li>
+                <li>JIN</li>
+                <li>YOONGI</li>
+                <li>HOSEOK</li>
+                <li>JIMIN</li>
+                <li>TAEHYUNG</li>
+                <li>JUNGKOOK</li>
+            </ul>
+        </li>
+       </ul></p>
+
+     <!--Inserting a button that directs you to someother page-->
+    <center>
+        <p><b>Know more about BTS!</b></p>
+        <a href="https://en.wikipedia.org/wiki/BTS" target=_blank title="This takes you to BTS's wikipedia!">
+       <button style="background-color: aqua;border-radius: 4px;">Click here!</button>
+       </a>
+    </center>
+    <br>
+
+       <h3 align="center"><b>STORE TIMINGS</b></h3>
+
+        <!--Inserting a table-->
+       <center>
+        <table bgcolor="black" width="700" >
+        <tr bgcolor="pink">
+            <th width="100">Sunday</th>
+            <th width="100">Monday</th>
+            <th width="100">Tuesday</th>
+            <th width="100">Wednesday</th>
+            <th width="100">Thursday</th>
+            <th width="100">Friday</th>
+            <th width="100">Saturday</th>
+
+        </tr>
+        <tr bgcolor="lightblue" align="center">
+            <td>Closed</td>
+            <td>9-5</td>
+            <td>9-5</td>
+            <td>9-5</td>
+            <td>9-5</td>
+            <td>9-5</td>
+            <td>Closed</td>
+        </tr>
+       </table>
+    </center>
+       
+       <br>
+
+       <center><h4><b>Check our store out!</b></h4></center>
+      
+        <!--Creating a form-->
+         <!--Here types refer/ have predefined-->
+        <form align="center">
+
+            <div>
+                <label for="fname">First Name: </label>
+                <input type="text" id="fname" name="fname" placeholder="Spongebob" required>
+            </div>
+
+            <br>
+
+            <div>
+                <label for="lname">Last Name: </label>
+                <input type="text" id="lname" name="lname" placeholder="SquarePants" required>
+            </div>
+
+            <br>
+
+             <div>
+                <label for="email"> EmailID: </label>
+                <input type="email" id="email" name="email" placeholder="SPants@gmail.com" required>
+            </div>
+
+            <br>
+
+             <div>
+                <label for="tel">Telephone Number: </label>
+                <input type="tel" id="tel" name="tel" placeholder="1234566666" maxlength="10" required>
+            </div>
+
+            <br>
+
+            <div>
+                <label for="bdate">Birthday: </label>
+                <input type="date" id="bdate" name="bdate" required>
+            </div>
+
+            <br>
+
+            <div>
+                <label for="gender">Gender: </label>
+
+                <label for="F">Female</label>
+                <input type="radio" id="F"  name="gender" value="F">
+
+                <label for="M">Male</label>
+                <input type="radio" id="M" name="gender" value="M">
+
+                <label for="O">Other</label>
+                <input type="radio" id="O" name="gender" value="O">
+                
+            </div>
+
+            <br>
+
+            <div>
+                <label for="item">Select an Item: </label>
+                <select id="item" name="item" required>
+                    <option value="N">Namjoon Photocard</option>
+                    <option  value="J"> Jin Photocard</option>
+                    <option  value="Y">Yoongi Photocard</option>
+                    <option  value="H">Hoseok Photocard</option>
+                    <option  value="JM">Jimin Photocard</option>
+                    <option  value="T">Taehyung Photocard</option>
+                    <option  value="JK">Jungkook Photocard</option>
+                    <option  value="BTS">BTS Photocard</option>
+                    <option  value="L">Lightstick</option>
+                    <option  value="M">Merch</option>
+                </select>
+            </div>
+
+            <br>
+
+             <div>
+                <label for="quantity">Quantity: </label>
+                <input type="number" id="quantity" name="quantity" min="0" max="90" value="0" required>
+            </div>
+
+            <br>
+
+             <div>
+                <label for="payment">Payment: </label>
+                <select  id="payment" name="payment" required>
+                    <option value="credit">Credit Card</option>
+                    <option value="Debit">Debit Card</option>
+                    <option value="cod">Cash On Delivery</option>
+                    <option value="epay">Epay</option>
+                </select>
+            </div>
+
+            <br>
+
+              <div>
+                <label for="checkout">Checkout: </label>
+                <input type="checkbox" id="checkout" name="checkout" required>
+            </div>
+
+            <br>
+
+            <div>
+                <input type="reset" style="color: rgb(255, 0, 115);" title="Click here to start again!">
+            </div>
+
+            <br>
+
+            <div>
+                <input type="submit" style="color:  rgb(105, 174, 198);" title="Finish shopping!">
+            </div>
+
+        </form>
+       
+       <p align="center" style="color: rgb(169, 59, 106);">Thank you for shopping🥰<br>🌸Have a nice day🌸</p>
+      
+    </body>
+
+</html>

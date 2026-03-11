@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dynamic Student Task Board</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-image: url("cinnamoroll.jpg");
+            background-attachment: fixed;
+            background-position: center;
+           background-size: cover;
+            /*background: linear-gradient(to right, rgb(153, 153, 240), rgb(97, 144, 162),rgb(92, 236, 239));*/
+            text-align: center;
+        }
+
+        .taskCard {
+            display: flex;
+            flex-wrap: wrap;
+            background: lightblue;
+            padding: 10px;
+            margin: 10px auto;
+            width: 300px;
+            border-radius: 8px;
+            box-shadow: 0 0 5px gray;
+        }
+
+        .deleteBtn {
+            background-color:blue;
+            color: white;
+            margin-left: auto;
+            border: none;
+            padding: 5px 10px;  
+            margin-top: 5px;
+            cursor: pointer;
+        }
+        .deleteBtn:hover{
+             color: #f8fdfe;
+             background-color: #f673d9;
+        }
+    </style>
+</head>
+<body>
+    <h2 style="color: darkred;">STUDENT TASK BOARD</h2>
+    <input type="text" id="taskInput" placeholder="Enter task">
+    <button id="addBtn">Add Task</button>
+
+    <div id="taskContainer"></div>
+
+<script>
+    const taskInput=document.getElementById("taskInput");
+    const addBtn=document.getElementById("addBtn");
+    const taskContainer=document.getElementById("taskContainer");
+
+    let count=0;
+    addBtn.addEventListener("click",function()
+{
+        let taskText = taskInput.value;
+        if(taskText==="")/*if no task is entered, alert is given.*/
+    {
+        alert("Please enter a task");
+        return;
+    }
+    let taskDiv = document.createElement("div");/* adding value to div tag*/
+    taskDiv.classList.add("taskCard"); /*adding a class, to invoke taskCard css styling*/
+    count++;
+    taskDiv.id = "task" + count;
+    taskDiv.textContent = taskText;
+    // create delete button
+    let deleteBtn = document.createElement("button");
+    deleteBtn.textContent = "Delete";
+    deleteBtn.classList.add("deleteBtn");
+    // append taskcard to the taskcontainer
+    taskDiv.appendChild(deleteBtn);
+    taskContainer.appendChild(taskDiv);
+    taskInput.value = "";
+    //delete button
+    deleteBtn.addEventListener("click",function()
+    {
+        taskDiv.remove();
+    });
+});
+
+    /*
+    another method for deletion using onclick method
+        deleteBtn.onClick = function()
+        {
+            taskDiv.remove();
+        }
+    */
+</script>
+</body>
+</html>
